@@ -1,5 +1,5 @@
 ## MVP List
-HomeFlicks, a Netflix clone, is a video based streaming subscription service that allows members to watch movies without commercials on an internet-connected device.   
+HomeFlicks, a Netflix clone, is a video based streaming subscription service that allows members to watch movies and pick their favorites without commercials on an internet-connected device.   
 
 1. ### Hosting on Heroku (03/--/2020)
 
