@@ -37,10 +37,12 @@
 | `title`       | string    	| not null, indexed, unique 	|
 | `description` | text      	| not null                  	|
 | `year`        | integer   	| not null                  	|
+| `genre_id`    | integer       | not null, indexed             |
 | `created_at`  | datetime  	| not null                  	|
 | `updated_at`  | datetime  	| not null                  	|
 
 * index at `title`
+* index at `genre_id`
 
 
 
