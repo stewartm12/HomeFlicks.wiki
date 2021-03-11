@@ -3,18 +3,20 @@
 ## HTML
 * `GET /` `StaticPagesController#root`
 
-## API Endpoints
+## API Endpoints 
+
+### `users`
 * `GET /api/users` - return the user's account information
 * `POST /api/users` - sign up
 
-## profiles
+### `profiles`
 * `GET /api/profiles/:id` - gets all information of a specific profile
 * `PATCH api/profiles/:id` - edits a specific profile
 * `POST /api/profiles` - creates a new profile
 * `DELETE api/profiles/:id` - deletes a specific profile
 
-## genres
+### `genres`
 * `GET /api/genres/:id` - gets a specific genre
 
-## movies
+### `movies`
 * `GET /api/movies/:id` - gets a movie
