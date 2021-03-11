@@ -9,11 +9,20 @@ HomeFlicks, a Netflix clone, is a video based streaming subscription service tha
 > * Users can't use certain features without logging in (adding movies to favorites)
 
 3. ### Display Videos (03/--/2020,0 days)
+> * Users can view movies while signed in 
+> * Home page while render the list of movies in rows
+> * Movies can be controlled via custom control (audio control, play/pause, fwd/bwd, fullscreen)
+> * Home page will randomly play a movie trailer every time the home page is refreshed
 
 4. ### Genres (03/--/2020,0 days)
+> * Movies can belong to one or more genres
 
 5. ### Search (03/--/2020,0 days)
+> * Users are able to search up movies via the search box
+> * Search bar will display movies that are the same to some degree of the search bar value if not found
 
 6. ### MyList (CRUD) (03/--/2020,0 days)
+> * Users will be able to create, update, and destroy myList that contains movies
+> * Users will be able to view the movie while still in the myList page
 
 7. ### Production README (03/--/2020,0 days)
