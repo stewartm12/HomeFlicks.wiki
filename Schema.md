@@ -20,12 +20,10 @@
 | `id`          | integer       | not null, primary key |
 | `user_id`     | integer   	| not null, indexed    	|
 | `image_id`    | integer    	| not null, indexed    	|
-| `movie_id`    | integer   	| not null, indexed    	|
 | `created_at`  | datetime  	| not null             	|
 | `updated_at`  | datetime  	| not null             	|
 
 * index on `user_id`
-* index on `movie_id`
 * index on `image_id`
 
 ## `images`
@@ -45,7 +43,7 @@
 | `created_at`  | datetime   	| not null                  	|
 | `updated_at`  | datetime      | not null, indexed             |
 
-* index on `user_id`
+* index on `profile_id`
 * index on `image_id`
 
 ## `movies`
@@ -85,5 +83,14 @@
 * index at `movie_id`
 * index at `genre_id`
 
+## `user_movies`
+| column name     	| data type 	| details                   	|
+|-----------------	|-----------	|---------------------------	|
+| `id`              	| integer   	| not null, primary key     	|
+| `movie_id`        	| integer    	| not null, indexed       	|
+| `profile_id`        	| integer    	| not null, indexed     	|
+| `created_at`          | datetime  	| not null                  	|
+| `updated_at`          | datetime  	| not null                  	|
 
-
+* index at `movie_id`
+* index at `profile_id`
