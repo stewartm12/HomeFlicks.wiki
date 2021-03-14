@@ -12,4 +12,3 @@
 > >  `genreIndexComponent`
 * `/browse/movie/:movieId`
 >  `MovieIndex`
-> >  `MovieIndexComponent`
