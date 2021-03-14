@@ -6,8 +6,8 @@
 ## API Endpoints 
 
 ### `users`
-* `GET /api/users` - return the user's account information
-* `POST /api/users` - sign up
+* `GET /api/users/:id` - return the user's account information
+* `POST /api/users/new` - sign up
 
 ### `profiles`
 * `GET /api/profiles/:id` - gets all information of a specific profile
