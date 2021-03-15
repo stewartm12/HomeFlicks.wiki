@@ -5,19 +5,16 @@
                     1: {
                        id: 1,
                        email: "jacksparrow@icloud.com",
-                       profileId: [10, 11],
                        myList: []
                     },
                     2: {
                        id: 2,
                        email: "danielcooper@hotmail.com",
-                       profileId: [12, 13],
                        myList: []
                     },
                     3: {
                        id: 3,
                        email: "jasonjs@gmail.com",
-                       profileId: [14, 15],
                        myList: []
                     }
                },
