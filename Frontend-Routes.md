@@ -1,14 +1,20 @@
 ### Frontend Routes 
 
 * `/login`
-> * `SessionForm`
+>  `SessionForm`
+
 * `/signup`
-> * `sessionForm`
+>  `sessionForm`
+
 * `/browse`
->  `MovieIndex`
-> >  `MovieIndexItem`
+>  `myList component`
+> > `myListIndex`
+
+> `genreList component`
+> >  `genreListItem`
+> > > `movieListItem`
 * `/browse/genre/:genreId`
 >  `genreIndex`
-> >  `genreIndexComponent`
+
 * `/browse/movie/:movieId`
 >  `MovieIndex`
