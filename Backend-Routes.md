@@ -6,14 +6,9 @@
 ## API Endpoints 
 
 ### `users`
-* `GET /api/users/:id` - return the user's account information
+* `GET /api/users/:user_id` - return the user's account information
 * `POST /api/users/new` - sign up
-
-### `profiles`
-* `GET /api/profiles/:id` - gets all information of a specific profile
-* `PATCH api/profiles/:id` - edits a specific profile
-* `POST /api/profiles` - creates a new profile
-* `DELETE api/profiles/:id` - deletes a specific profile
+* `GET /api/users/:user_id/movies` - returns the user's list of movies
 
 ### `genres`
 * `GET /api/genres/:id` - gets a specific genre
