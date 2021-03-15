@@ -5,56 +5,21 @@
                     1: {
                        id: 1,
                        email: "jacksparrow@icloud.com",
-                       profileId: [10, 11]
+                       profileId: [10, 11],
+                       myList: []
                     },
                     2: {
                        id: 2,
                        email: "danielcooper@hotmail.com",
-                       profileId: [12, 13]
+                       profileId: [12, 13],
+                       myList: []
                     },
                     3: {
                        id: 3,
                        email: "jasonjs@gmail.com",
-                       profileId: [14, 15]
+                       profileId: [14, 15],
+                       myList: []
                     }
-               },
-               profiles: {
-                         10: {
-                             id: 10,
-                             name: "shanto",
-                             userId: 1,
-                             myList: []
-                         },
-                         11: {
-                             id: 11,
-                             name: "malec",
-                             userId: 1,
-                             myList: []
-                         },
-                         12: {
-                             id: 12,
-                             name: "chad",
-                             userId: 2,
-                             myList: []
-                         },
-                         13: {
-                             id: 13,
-                             name: "faviton",
-                             userId: 2,
-                             myList: []
-                         }, 
-                         14: {
-                             id: 14,
-                             name: "Xtine",
-                             userId: 3,
-                             myList: []
-                         },
-                         15: {
-                             id: 15,
-                             name: "molly",
-                             userId: 3,
-                             myList: []
-                         }
                },
                movies: {
                       1: {
@@ -86,15 +51,18 @@
                genre: {
                       21: {
                           id: 21,
-                          name: "Comedy"
+                          name: "Comedy",
+                          movieList: []
                       },
                       22: {
                           id: 22, 
-                          name: "horror"
+                          name: "horror",
+                          movieList: []
                       },
                       23: {
                           id: 23,
-                          name: "Adventure"
+                          name: "Adventure",
+                          movieList: []
                       }
                }
      },
