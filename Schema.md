@@ -13,18 +13,6 @@
  * index on `email, unique: true`
  * index on `session_token, unique: true`
 
-## `profiles`
-| column name 	| data type 	| details, primary key 	|
-|-------------	|-----------	|----------------------	|
-| `id`          | integer       | not null, primary key |
-| `user_id`     | integer   	| not null, indexed    	|
-| `image_id`    | integer    	| not null, indexed    	|
-| `created_at`  | datetime  	| not null             	|
-| `updated_at`  | datetime  	| not null             	|
-
-* index on `user_id`
-* index on `image_id`
-
 ## `images`
 | column name 	| data type 	| details                   	|
 |-------------	|-----------	|---------------------------	|
